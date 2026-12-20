@@ -1,1 +1,22 @@
-/* Add CSS Styling */
+#number2 {
+  color: blue;
+  font-size: 64px;
+}
+
+#number4 {
+  color: black;
+  background-color: rgb(64, 253, 102);
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.classic {
+  color: black;
+  background-color: rgb(255, 160, 160);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 22px;
+}
+
+.classic.classic-title {
+  font-size: 32px;
+}
