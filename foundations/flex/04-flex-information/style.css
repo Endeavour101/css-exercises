@@ -1,5 +1,5 @@
 body {
-  font-family: 'Courier New', Courier, monospace;
+  font-family: "Courier New", Courier, monospace;
 }
 
 img {
@@ -10,6 +10,9 @@ img {
 .title {
   font-size: 36px;
   font-weight: 900;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 32px;
 }
 
 /* do not edit this footer */
@@ -23,4 +26,20 @@ img {
   align-items: center;
   justify-content: center;
   background: #eee;
+}
+
+.info-ribbon {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 8px;
+  gap: 52px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  align-items: center;
+  text-align: center;
+  max-width: 200px;
 }
